@@ -26,7 +26,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "lh3.googleusercontent.com" },
       { protocol: "https", hostname: "icons.veryicon.com" },
       { protocol: "https", hostname: "file.pasarjaya.cloud" },
-      { protocol: "https", hostname: "file.santosatechid.cloud" },
+      { protocol: "https", hostname: "file.santosatech.id" },
     ],
     // Use modern image formats for better compression
     formats: ["image/avif", "image/webp"],

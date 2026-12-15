@@ -59,7 +59,7 @@ export function LazyImage({ src, alt, width = 40, height = 40, className = "", f
           className={`${className} ${isLoaded ? "opacity-100" : "opacity-0"} transition-opacity duration-300`}
           onLoad={handleImageLoad}
           onError={handleImageError}
-          unoptimized={src.includes("file.santosatechid.cloud")}
+          unoptimized={src.includes("file.santosatech.id")}
         />
       )}
     </div>

@@ -55,7 +55,7 @@ export function ImageWithFallback({
         onError={handleError}
         onLoad={handleLoad}
         priority={priority}
-        unoptimized={imgSrc.includes("file.santosatechid.cloud")}
+        unoptimized={imgSrc.includes("file.santosatech.id")}
       />
     </div>
   );
